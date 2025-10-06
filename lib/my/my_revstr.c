@@ -6,7 +6,7 @@
 ** if positive or null.
 */
 #include <stdio.h>
-#include "mya.h"
+#include "my.h"
 
 char *my_revstr(char *str)
 {

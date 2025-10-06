@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-#include "mya.h"
+#include "my.h"
 
 int my_compute_square_root(int nb)
 {

@@ -6,7 +6,7 @@
 ** if positive or null.
 */
 #include <unistd.h>
-#include "mya.h"
+#include "my.h"
 
 int my_putstr(char const *str)
 {

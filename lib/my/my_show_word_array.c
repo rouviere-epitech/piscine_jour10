@@ -8,7 +8,7 @@
 #include <stdio.h>
 #include <unistd.h>
 #include <stdlib.h>
-#include "mya.h"
+#include "my.h"
 
 int my_show_word_array(char *const *tab)
 {

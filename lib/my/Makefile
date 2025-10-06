@@ -13,11 +13,10 @@ SRC     =       $(wildcard *.c)
 OBJ 	= 		$(SRC:.c=.o)
 
 CC = clang
-CFLAGS = -I../../include
 
 all:	$(NAME)
 	cp $(NAME) ../../lib/
-	cp mya.h ../../include/
+	cp my.h ../../include/
 
 $(NAME):		$(OBJ)
 	ar rc $(NAME) $(OBJ)

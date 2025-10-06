@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-#include "mya.h"
+#include "my.h"
 
 void my_sort_int_array(int *tab, int size)
 {
